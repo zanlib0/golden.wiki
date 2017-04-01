@@ -1,5 +1,3 @@
-# cjson Format
-
 `*.cjson` is a format for storing serialised data for Golden tournaments. At it's core it's basically a JSON data structure, however the separate extension is used to more easily differentiate between tournament files and other data files.
 
 The `cjson` files are serialised using the `serialise` function found in the [main.js](https://github.com/MrHuds0n/golden/blob/photon/src/web/js/main.js) and can be deserialised using the `deserialise` function.
