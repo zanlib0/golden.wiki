@@ -1,5 +1,3 @@
-# tournament.js
-
 tournament.js is the file where the entire tournament logic for Golden lives.
 
 ## Classes
