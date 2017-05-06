@@ -18,7 +18,7 @@ The `meta` object stores the basic information about the tournament itself.
 - `name String` - the name of the tournament
 - `host String` - the host of the tournament (a store or another entity hosting the tournament)
 - `location String` - location of the tournament
-- `rank String` - this is one of the `["casual", "store", "regionals", "nationals", "worlds"]`, denoting the rank of the tournament.
+- `rank String` - this is one of the `["casual", "store", "cache", "regionals", "nationals", "worlds"]`, denoting the rank of the tournament.
 - `id String` - this is the 'private' tournament ID used to save changes in the Monolith web services. **Do not reveal this to third parties** as they will be able to overwrite the tournament data on Monolith.
 - `shortid String` - this is the 'public' tournament ID used to get changes from Monolith.
 
